@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Compass - Discover Your Future</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#home">🎓 Career Compass</a>
+  <nav>
+    <a href="#home" data-en="Home" data-hi="होम" data-kn="ಮುಖಪುಟ">Home</a>
+    <a href="#dashboard" data-en="Dashboard" data-hi="डैशबोर्ड" data-kn="ಡ್ಯಾಶ್‌ಬೋರ್ಡ್">Dashboard</a>
+    <a href="#quiz" data-en="Career Quiz" data-hi="करियर क्विज़" data-kn="ವೃತ್ತಿ ರಸಪ್ರಶ್ನೆ">Career Quiz</a>
+    <a href="#learn" data-en="Learn" data-hi="सीखें" data-kn="ಕಲಿಯಿರಿ">Learn</a>
+  </nav>
+  <a href="#careers">Explore Careers</a>
+  <select id="language" aria-label="Choose language">
+    <option value="en">English</option>
+    <option value="hi">हिन्दी</option>
+    <option value="kn">ಕನ್ನಡ</option>
+  </select>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <span class="tag">✨ YOUR FUTURE STARTS HERE</span>
+    <h1>Discover Your Passion.<br><span>Design Your Future.</span></h1>
+    <p>Find careers that match your interests, skills and dreams. Your journey starts with one small step.</p>
+    <a class="btn" href="#quiz">Find My Career →</a>
+    <a class="btn secondary" href="#about">Explore Features</a>
+  </div>
+  <div class="hero-art">
+    <div class="big-emoji">🚀</div>
+    <h2>Dream Big!</h2>
+    <p>Your future is full of possibilities.</p>
+    <div class="floating">⭐ 🎯 📚</div>
+  </div>
+</section>
+
+<!-- EXPLORE CAREERS SECTION -->
+
+<section class="section" id="careers">
+
+  <div class="section-heading">
+    <span class="tag">DISCOVER YOUR FUTURE</span>
+    <h2>Explore 6 Career Paths 🌈</h2>
+    <p>Discover different professions, skills and opportunities.</p>
+  </div>
+
+  <div class="career-explore-grid">
+
+    <div class="explore-card">
+      <div class="career-icon">💻</div>
+      <h3>Technology & IT</h3>
+      <p>Explore computers, coding, software and artificial intelligence.</p>
+      <h4>Career Options</h4>
+      <ul>
+        <li>Software Developer</li>
+        <li>AI Engineer</li>
+        <li>Cybersecurity Analyst</li>
+      </ul>
+      <a href="https://www.youtube.com/results?search_query=technology+careers+for+students" target="_blank" rel="noopener">Explore Learning Videos ↗</a>
+    </div>
+
+    <div class="explore-card">
+      <div class="career-icon">🎨</div>
+      <h3>Creative & Design</h3>
+      <p>Turn your imagination into creative designs and digital experiences.</p>
+      <h4>Career Options</h4>
+      <ul>
+        <li>Graphic Designer</li>
+        <li>UI/UX Designer</li>
+        <li>Animator</li>
+      </ul>
+      <a href="https://www.youtube.com/results?search_query=graphic+design+careers+for+beginners" target="_blank" rel="noopener">Explore Learning Videos ↗</a>
+    </div>
+
+    <div class="explore-card">
+      <div class="career-icon">🩺</div>
+      <h3>Healthcare & Medical</h3>
+      <p>Help people improve their health and make a difference in society.</p>
+      <h4>Career Options</h4>
+      <ul>
+        <li>Doctor</li>
+        <li>Nurse</li>
+        <li>Medical Lab Technician</li>
+      </ul>
+      <a href="https://www.youtube.com/results?search_query=medical+careers+for+students" target="_blank" rel="noopener">Explore Learning Videos ↗</a>
+    </div>
+
+    <div class="explore-card">
+      <div class="career-icon">📊</div>
+      <h3>Business & Management</h3>
+      <p>Learn about business, finance, marketing and leadership.</p>
+      <h4>Career Options</h4>
+      <ul>
+        <li>Entrepreneur</li>
+        <li>Business Analyst</li>
+        <li>Marketing Manager</li>
+      </ul>
+      <a href="https://www.youtube.com/results?search_query=business+careers+for+students" target="_blank" rel="noopener">Explore Learning Videos ↗</a>
+    </div>
+
+    <div class="explore-card">
+      <div class="career-icon">📚</div>
+      <h3>Education & Teaching</h3>
+      <p>Share knowledge and inspire the next generation.</p>
+      <h4>Career Options</h4>
+      <ul>
+        <li>Teacher</li>
+        <li>Professor</li>
+        <li>Educational Trainer</li>
+      </ul>
+      <a href="https://www.youtube.com/results?search_query=teaching+careers+for+students" target="_blank" rel="noopener">Explore Learning Videos ↗</a>
+    </div>
+
+    <div class="explore-card">
+      <div class="career-icon">🏛️</div>
+      <h3>Government & Public Service</h3>
+      <p>Serve society through administration and public service.</p>
+      <h4>Career Options</h4>
+      <ul>
+        <li>Civil Servant</li>
+        <li>Government Officer</li>
+        <li>Public Administrator</li>
+      </ul>
+      <a href="https://www.youtube.com/results?search_query=government+careers+in+India" target="_blank" rel="noopener">Explore Learning Videos ↗</a>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="section" id="about">
+  <div class="section-heading">
+    <span class="tag">ABOUT OUR PROJECT</span>
+    <h2>One Platform. Many Possibilities.</h2>
+    <p>A smart career guidance prototype for school and college students.</p>
+  </div>
+  <div class="feature-grid">
+    <article class="feature"><div>🧠</div><h3>Interest Quiz</h3><p>Explore your interests and strengths.</p></article>
+    <article class="feature"><div>🎯</div><h3>Career Matching</h3><p>Get career suggestions based on your answers.</p></article>
+    <article class="feature"><div>🗺️</div><h3>Learning Roadmap</h3><p>Discover skills and steps to explore.</p></article>
+    <article class="feature"><div>🤖</div><h3>Career Assistant</h3><p>Ask questions to our built-in guidance chatbot.</p></article>
+    <article class="feature"><div>🏆</div><h3>Certificate</h3><p>Generate a quiz completion certificate.</p></article>
+    <article class="feature"><div>🌐</div><h3>Multilingual</h3><p>Use the interface in three languages.</p></article>
+  </div>
+</section>
+
+<section class="section dashboard" id="dashboard">
+  <div class="section-heading">
+    <span class="tag">YOUR SPACE</span>
+    <h2>Student Dashboard</h2>
+    <p>Your saved profile and quiz activity.</p>
+  </div>
+  <div class="dashboard-grid">
+    <article class="panel">
+      <h3>👤 Student Profile</h3>
+      <div id="profileInfo">No profile saved yet. Complete the quiz to get started.</div>
+      <button class="btn small" onclick="editProfile()">Edit Profile</button>
+    </article>
+    <article class="panel">
+      <h3>📈 Quiz Progress</h3>
+      <div class="stat" id="quizCount">0</div>
+      <p>Quiz attempts saved on this device</p>
+      <div class="stat" id="lastCareer">Not yet available</div>
+      <p>Latest top career match</p>
+    </article>
+    <article class="panel">
+      <h3>💾 Saved Careers</h3>
+      <div id="savedCareers">No saved careers yet.</div>
+    </article>
+  </div>
+</section>
+
+<section class="section quiz-section" id="quiz">
+  <div class="section-heading">
+    <span class="tag">DISCOVER YOUR STRENGTHS</span>
+    <h2>Let's Find Your Career! 🌈</h2>
+    <p>Complete your profile and answer all the questions.</p>
+  </div>
+
+  <form id="careerForm">
+    <div class="panel form-panel">
+      <h3>👋 Your Profile</h3>
+      <label for="studentName">Full Name</label>
+      <input id="studentName" type="text" placeholder="Enter your name" required>
+
+      <label for="education">Education Level</label>
+      <select id="education" required>
+        <option value="">Choose education</option>
+        <option>Class 8-10</option>
+        <option>Class 11-12</option>
+        <option>Diploma</option>
+        <option>Undergraduate</option>
+        <option>Postgraduate</option>
+      </select>
+
+      <label for="age">Age</label>
+      <input id="age" type="number" min="10" max="100" placeholder="Enter age" required>
+    </div>
+
+    <div id="questions"></div>
+    <button class="btn submit-btn" type="submit">Discover My Career 🚀</button>
+  </form>
+</section>
+
+<section class="section results" id="results" hidden>
+  <div class="section-heading">
+    <span class="tag">YOUR RESULTS</span>
+    <h2 id="welcome">Your Career Matches</h2>
+    <p>These are suggestions based on your quiz answers, not a formal aptitude test.</p>
+  </div>
+  <div id="careerCards" class="career-grid"></div>
+  <button class="btn" onclick="restartQuiz()">Retake Quiz ↻</button>
+</section>
+
+<section class="section" id="learn">
+  <div class="section-heading">
+    <span class="tag">LEARN SOMETHING NEW</span>
+    <h2>Free Learning Resources 📺</h2>
+    <p>Explore beginner-friendly tutorials and build useful skills.</p>
+  </div>
+  <div class="feature-grid">
+    <article class="feature">
+      <div>🌐</div><h3>HTML & Web Design</h3>
+      <p>Learn how to create web pages from scratch.</p>
+      <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=kUMe1FH4CHE">Watch HTML course ↗</a>
+    </article>
+    <article class="feature">
+      <div>🎨</div><h3>CSS & Styling</h3>
+      <p>Learn styling and responsive web design.</p>
+      <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=OXGznpKZ_sA">Watch CSS course ↗</a>
+    </article>
+    <article class="feature">
+      <div>⚡</div><h3>JavaScript</h3>
+      <p>Learn programming and interactive websites.</p>
+      <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=PkZNo7MFNFg">Watch JavaScript course ↗</a>
+    </article>
+    <article class="feature">
+      <div>🐍</div><h3>Python</h3>
+      <p>Start learning programming with Python.</p>
+      <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=rfscVS0vtbw">Watch Python course ↗</a>
+    </article>
+    <article class="feature">
+      <div>🤖</div><h3>Artificial Intelligence</h3>
+      <p>Explore AI and machine learning concepts.</p>
+      <a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=artificial+intelligence+for+beginners+freeCodeCamp">Explore AI tutorials ↗</a>
+    </article>
+    <article class="feature">
+      <div>🏛️</div><h3>Government Careers</h3>
+      <p>Explore official career and employment guidance.</p>
+      <a target="_blank" rel="noopener" href="https://www.youtube.com/channel/UC67PKUJUWojcAwR5TBnocdw">National Career Service ↗</a>
+    </article>
+  </div>
+</section>
+
+<section class="section chatbot-section" id="chatbot">
+  <div class="section-heading">
+    <span class="tag">CAREER ASSISTANT</span>
+    <h2>Ask Career Compass 🤖</h2>
+    <p>Ask simple questions about careers, skills and learning paths.</p>
+  </div>
+  <div class="chat-box">
+    <div id="chatMessages" class="chat-messages">
+      <div class="bot-message">Hello! 👋 I'm Career Compass. Ask me about technology, design, healthcare, business, teaching or government careers.</div>
+    </div>
+    <form id="chatForm" class="chat-input">
+      <input id="chatInput" type="text" placeholder="Ask a career question..." required>
+      <button class="btn" type="submit">Send</button>
+    </form>
+    <div class="suggestions">
+      <button onclick="quickAsk('How can I become a software developer?')">Software developer</button>
+      <button onclick="quickAsk('What skills should I learn?')">Skills to learn</button>
+      <button onclick="quickAsk('Tell me about government careers')">Government careers</button>
+    </div>
+  </div>
+</section>
+
+<section class="section certificate-section" id="certificate">
+  <div class="section-heading">
+    <span class="tag">CELEBRATE YOUR EFFORT</span>
+    <h2>Quiz Completion Certificate 🏆</h2>
+    <p>Complete the career quiz to generate your certificate.</p>
+  </div>
+  <div id="certificatePreview" class="certificate">
+    <div class="certificate-inner">
+      <div class="cert-icon">🎓</div>
+      <h2>Certificate of Completion</h2>
+      <p>This certificate is proudly presented to</p>
+      <h1 id="certName">Student Name</h1>
+      <p>For completing the Career Compass career exploration quiz.</p>
+      <p class="cert-date" id="certDate">Career Compass</p>
+      <p class="cert-note">Career exploration participation certificate</p>
+    </div>
+  </div>
+  <button class="btn" onclick="downloadCertificate()">Print / Save Certificate</button>
+  <p class="small-note">Use your browser's print window and choose Save as PDF.</p>
+</section>
+
+</main>
+
+<footer>
+  <h3>🎓 Career Compass</h3>
+  <p>Your interests. Your skills. Your future.</p>
+  <p>SDC Project | Career Guidance System</p>
+  <a href="#home">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
